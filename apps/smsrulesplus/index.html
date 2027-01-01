@@ -1,69 +1,118 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SMSRulesPlus — Smart SMS &amp; MMS Organizer</title>
-  <style>
-    :root {
-      --bg: #0f172a;
-      --card: #1e293b;
-      --text: #e2e8f0;
-      --muted: #94a3b8;
-      --accent: #38bdf8;
-      --border: #334155;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-      padding: 40px 16px;
-    }
-    .container {
-      max-width: 780px;
-      margin: 0 auto;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 36px;
-    }
-    h1 { margin-top: 0; color: #f8fafc; }
-    .muted { color: var(--muted); }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .links { margin-top: 24px; display: flex; gap: 16px; flex-wrap: wrap; }
-    .btn {
-      display: inline-block;
-      padding: 10px 16px;
-      border-radius: 10px;
-      background: rgba(56, 189, 248, 0.14);
-      border: 1px solid rgba(56, 189, 248, 0.35);
-      color: var(--accent);
-      font-weight: 600;
-    }
-  </style>
+  <title>SMSRulesPlus — soltechin Araçlar</title>
+  <meta name="description" content="SMSRulesPlus — SMS/MMS mesajlarını %100 cihaz içinde akıllı kurallarla sınıflandıran, gizlilik odaklı Varsayılan SMS/MMS uygulaması." />
+  <link rel="icon" type="image/png" href="../../assets/img/favicon.png" />
+  <link rel="stylesheet" href="../../assets/css/style.css?v=14" />
 </head>
 <body>
-  <div class="container">
-    <h1>SMSRulesPlus</h1>
-    <p class="muted">by Soltechin Apps</p>
-    <p>
-      SMSRulesPlus is a privacy-first Default SMS &amp; MMS Handler for Android that automatically organizes
-      messages into smart folders (Contacts, OTP Codes, Spending, Bills, Delivery, Education, Health, Announcements)
-      using 100% on-device rules.
-    </p>
-    <ul>
-      <li>100% on-device processing — zero cloud uploads or tracking</li>
-      <li>Custom &amp; built-in smart classification rules</li>
-      <li>Interactive notification actions (Reply, Mark as Read, Archive, Delete)</li>
-    </ul>
-    <div class="links">
-      <a class="btn" href="./privacy-policy.html">Privacy Policy</a>
-      <a class="btn" href="https://github.com/soltechin/SMSRulesPlus" target="_blank" rel="noopener">GitHub Repository</a>
+  <div class="ambient-glow"></div>
+
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="../../index.html" class="brand-logo">
+        <img src="../../assets/img/logo-icon.png" alt="soltechin Logo" />
+        <div class="brand-wordmark">
+          <div class="brand-name"><span class="brand-sol">sol</span><span class="brand-tech">tech</span><span class="brand-in">in</span></div>
+          <div class="brand-tagline">MOBILE APPS &amp; GAMES</div>
+        </div>
+      </a>
+      <div class="nav-actions">
+        <a href="../../index.html#apps" class="control-btn">
+          <span data-lang-block="tr">← Ana Sayfa</span>
+          <span data-lang-block="en" style="display: none;">← Home</span>
+        </a>
+        <div class="lang-select-wrapper">
+          <select id="langSelect" class="lang-select" aria-label="Dil / Language">
+            <option value="tr">🇹🇷 TR</option>
+            <option value="en">🇬🇧 EN</option>
+          </select>
+          <span class="lang-select-arrow" aria-hidden="true">▾</span>
+        </div>
+        <button class="control-btn" id="themeToggle" aria-label="Açık Temaya Geç" title="Açık Tema">☀️ Açık</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="subpage-hero">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="../../index.html">soltechin</a> <span>/</span>
+        <a href="../../index.html#apps">
+          <span data-lang-block="tr">Araçlar</span>
+          <span data-lang-block="en" style="display: none;">Utilities</span>
+        </a> <span>/</span>
+        <strong>SMSRulesPlus</strong>
+      </div>
+
+      <div style="display: flex; align-items: center; gap: 24px; flex-wrap: wrap;">
+        <div class="app-icon-box" style="width: 92px; height: 92px; border-radius: 22px;">
+          <img src="../../assets/img/icon-smsrulesplus.png" alt="SMSRulesPlus Logo" />
+        </div>
+        <div>
+          <div class="section-badge" style="margin-bottom: 8px;">
+            <span class="dot"></span>
+            <span data-lang-block="tr">Araçlar • Android • Kişisel Proje (Mağaza Dışı)</span>
+            <span data-lang-block="en" style="display: none;">Utilities • Android • Personal Project (Not on Stores)</span>
+          </div>
+          <h1 class="section-title" style="margin: 0 0 6px;">SMSRulesPlus</h1>
+          <p style="color: var(--text-secondary); font-size: 1.05rem;">
+            <span data-lang-block="tr">Cihaz İçi Akıllı Kurallarla SMS/MMS Düzenleyici ve Şifreli Kasa</span>
+            <span data-lang-block="en" style="display: none;">100% On-Device Smart SMS &amp; MMS Rule Organizer and Encrypted Vault</span>
+          </p>
+        </div>
+      </div>
     </div>
   </div>
+
+  <div class="legal-container">
+    <div class="legal-card">
+      <div data-lang-block="tr">
+        <h2>Uygulama Hakkında</h2>
+        <p>
+          <strong>SMSRulesPlus</strong>, Android için geliştirilmiş, reklam ve takipçi içermeyen, mağaza dışı kişisel bir Varsayılan SMS/MMS uygulamasıdır. Gelen mesajlarınızı (Kişiler, OTP Kodları, Harcamalar, Faturalar, Kargo, Eğitim, Sağlık, Duyurular gibi) akıllı klasörlere cihaz içinde otomatik olarak ayırır.
+        </p>
+        <ul>
+          <li><strong>Cihaz İçi İşleme:</strong> Mesaj içerikleriniz, telefon numaralarınız ve özel kurallarınız geliştirici sunucularına aktarılmaz.</li>
+          <li><strong>Şifreli Yerel Kasa &amp; Biyometrik Kilit:</strong> Yerel kasa veritabanları SQLCipher ile şifrelenir ve Android otomatik bulut yedeğinden hariç tutulur.</li>
+          <li><strong>İsteğe Bağlı Kullanıcı Kontrollü Araçlar:</strong> Yalnızca sizin kendi API anahtarınızı / OAuth belirtecinizi girerek etkinleştirmeniz halinde isteğe bağlı Gemini yapay zekâ kural oluşturucu ve kişisel Google Drive yedeği kullanılabilir.</li>
+          <li><strong>Reklamsız &amp; Takipsiz:</strong> Üçüncü taraf reklam SDK'sı veya analitik takipçisi içermez.</li>
+        </ul>
+      </div>
+
+      <div data-lang-block="en" style="display: none;">
+        <h2>About the App</h2>
+        <p>
+          <strong>SMSRulesPlus</strong> is a personal, non-store, ad-free Default SMS &amp; MMS Handler for Android. It automatically sorts messages into smart folders (Contacts, OTP Codes, Spending, Bills, Delivery, Education, Health, Announcements, and custom folders) on your device.
+        </p>
+        <ul>
+          <li><strong>On-Device Core Processing:</strong> Message contents, phone numbers, and rules are never sent to any developer server.</li>
+          <li><strong>Encrypted Local Vault &amp; Biometric Lock:</strong> Local vault databases use SQLCipher encryption and are explicitly excluded from Android cloud auto-backup and device-to-device transfer.</li>
+          <li><strong>Optional User-Configured Tools:</strong> Only if you supply your own Gemini API key or Google Drive OAuth token, optional AI rule generation and personal Google Drive backup are available under your control.</li>
+          <li><strong>Zero Ads &amp; Zero Trackers:</strong> Contains no advertising SDKs or third-party analytics trackers.</li>
+        </ul>
+      </div>
+
+      <div style="display: flex; gap: 14px; flex-wrap: wrap; margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--border-color);">
+        <a href="https://soltechin.github.io/privacy-policies/smsrulesplus/" class="btn btn-primary">
+          <span data-lang-block="tr">🛡️ Gizlilik Politikası ↗</span>
+          <span data-lang-block="en" style="display: none;">🛡️ Privacy Policy ↗</span>
+        </a>
+        <a href="../../terms/smsrulesplus/index.html" class="btn btn-secondary">
+          <span data-lang-block="tr">⚖️ Hizmet Şartları</span>
+          <span data-lang-block="en" style="display: none;">⚖️ Terms of Service</span>
+        </a>
+        <a href="../../beta-test.html" class="btn btn-secondary">
+          <span data-lang-block="tr">🧪 Kapalı Test Başvurusu</span>
+          <span data-lang-block="en" style="display: none;">🧪 Join Closed Beta</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/main.js?v=14"></script>
 </body>
 </html>

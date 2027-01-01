@@ -55,20 +55,6 @@ const translations = {
     "app.tespih.beta_sub": "APPLE TESTFLIGHT",
     "app.tespih.beta_main": "iOS Kapalı Test →",
     "app.tespih.badge": "Android & iOS",
-    "app.games.cat": "Oyunlar • Çok Yakında!",
-    "app.games.title": "Mina's Pixel Pets",
-    "app.games.desc": "Sevimli sanal evcil hayvanınızı büyütün, odalarını dekore edin ve mevsimsel etkinliklerin tadını çıkarın. Çocuk dostu ve çevrimdışı oynanabilen sıcak bir evcil hayvan bakım oyunu!",
-    "app.games.f1": "Sanal Evcil Hayvan Bakımı",
-    "app.games.f2": "Oda Dekorasyonu & Mevsimler",
-    "app.games.f3": "Çevrimdışı Oynanabilir",
-    "app.games.f4": "Çok Yakında!",
-    "app.games.special_sub": "ÖZEL SAYFA",
-    "app.games.special_main": "Tanıtım Sayfası →",
-    "app.games.preview_sub": "GÖRSELLER",
-    "app.games.preview_main": "Ekran Görüntüleri →",
-    "app.games.details_link": "Oyun Sayfası",
-    "app.games.beta_link": "Kapalı Test",
-    "app.games.badge": "Çok Yakında!",
     "app.badge.get_it_on": "GOOGLE PLAY",
     "app.badge.app_store": "APP STORE",
     "app.btn.playstore": "Google Play",
@@ -87,7 +73,7 @@ const translations = {
     "about.b2.title": "Hafif ve Performanslı",
     "about.b2.desc": "Cihaz kaynaklarını yormayan, akıcı çalışan mimari yapı.",
     "about.b3.title": "Gizlilik Önceliği",
-    "about.b3.desc": "Verileriniz harici sunuculara aktarılmaz, cihaz içinde korunur.",
+    "about.b3.desc": "Geliştirici sunucularında kullanıcı hesabı tutulmaz; temel veriler cihaz içinde işlenir (harici reklam/harita servisleri Gizlilik Politikalarında şeffafça açıklanır).",
     "about.b4.title": "Sürekli Gelişim",
     "about.b4.desc": "Kullanıcı geri bildirimleriyle şekillenen ve güncellenen ürünler.",
     "reviews.badge": "KULLANICI GERİ BİLDİRİMLERİ",
@@ -103,9 +89,6 @@ const translations = {
     "blog.b2.date": "Kasım 2026 • Yayında! iOS & Apple",
     "blog.b2.title": "Tespih & Tasbih: Zikir & Dhikr Artık Apple App Store'da Yayında!",
     "blog.b2.desc": "Google Play'in ardından Tespih & Tasbih: Zikir & Dhikr uygulamamız şimdi iPhone ve iPad kullanıcıları için resmi olarak App Store'da yayınlandı! Gerçekçi boncuk fiziği, sesler, kıble pusulası ve zikir sayacı ile hemen App Store'dan indirebilirsiniz.",
-    "blog.b3.date": "Çok Yakında! • Oyun Stüdyosu",
-    "blog.b3.title": "Mina's Pixel Pets İçin Geliştirme Süreci Devam Ediyor!",
-    "blog.b3.desc": "Games kategorimizdeki sevimli sanal evcil hayvan bakım oyunumuz Mina's Pixel Pets geliştirme aşamasında; huzurlu retro piksel sanatı ve çevrimdışı oynanışıyla çok yakında Google Play ve App Store'da!",
     "faq.badge": "SIKÇA SORULAN SORULAR",
     "faq.title": "Merak Edilenler",
     "faq.q1": "Uygulamalarınızın Gizlilik Politikası sayfalarına nereden ulaşabilirim?",
@@ -124,27 +107,26 @@ const translations = {
     "contact.location.val": "Alacaatlı, Ankara, Türkiye",
     "contact.social.title": "Sosyal Medya & Mağazalar",
     "contact.form.title": "Bize Mesaj Gönderin",
-    "contact.form.subtitle": "Form yanıtlarınız güvenli altyapı üzerinden doğrudan soltechinapps@gmail.com adresimize ulaşır.",
+    "contact.form.subtitle": "Mesajınız üçüncü taraf form sunucularına uğramadan doğrudan kendi e-posta uygulamanız üzerinden soltechinapps@gmail.com adresine hazırlanır.",
     "contact.form.name": "Adınız Soyadınız",
     "contact.form.name_ph": "Örn: Caner Yılmaz",
     "contact.form.email": "E-posta Adresiniz",
     "contact.form.email_ph": "ornek@eposta.com",
     "contact.form.topic": "İlgili Uygulama / Konu",
     "contact.form.opt.general": "Genel / İş Birliği",
-    "contact.form.opt.games": "Mina's Pixel Pets",
     "contact.form.msg": "Mesajınız",
     "contact.form.msg_ph": "Mesajınızı buraya yazın...",
-    "contact.form.submit": "Mesajı Gönder",
-    "contact.form.success": "Teşekkürler! Mesajınız başarıyla iletildi.",
+    "contact.form.submit": "E-posta Taslağını Aç",
+    "contact.form.success": "E-posta uygulamanız hazırlandı! Açılmadıysa soltechinapps@gmail.com adresine doğrudan yazabilirsiniz.",
     "footer.desc": "Test odaklı ve kullanıcı deneyimi merkezli mobil uygulamalar ve oyunlar geliştiren bağımsız teknoloji stüdyosu.",
     "footer.col.apps": "Uygulamalarımız",
     "footer.col.legal": "Gizlilik & Doğrulama",
     "footer.privacy.dialpad": "Dialpad T9 Plus — Gizlilik Politikası",
+    "footer.privacy.smsrulesplus": "SMSRulesPlus — Gizlilik Politikası",
     "footer.privacy.tespih": "Tespih & Tasbih — Gizlilik Politikası",
     "footer.col.links": "Hızlı Bağlantılar",
     "footer.rights": "Tüm hakları saklıdır.",
-    "footer.app3": "Mina's Pixel Pets",
-    "footer.pages_info": "GitHub Pages için hazır • TR / EN • Koyu / Açık",
+    "footer.pages_info": "GitHub Pages • TR / EN • Koyu / Açık",
     "beta.breadcrumb": "Kapalı Test Başvurusu",
     "beta.badge": "GOOGLE PLAY KAPALI TEST & APPLE TESTFLIGHT",
     "beta.title": "Kapalı Test Katılımı",
@@ -156,8 +138,7 @@ const translations = {
     "beta.btn.copy": "📋 E-postayı Kopyala",
     "beta.copied": "Kopyalandı! ✅",
     "beta.info.title": "E-postanızda Belirtmeniz Gerekenler:",
-    "beta.info.item1": "Test etmek istediğiniz uygulama (Dialpad T9 Plus veya Tespih & Tasbih)",
-    "beta.minaspets_note": "Bu oyunumuz şu an aktif geliştirme aşamasında olup kapalı test sürecinde değildir. Test süreci başladığında sitemizden ve sosyal medya hesaplarımızdan duyurulacaktır.",
+    "beta.info.item1": "Test etmek istediğiniz uygulama (Dialpad T9 Plus, SMSRulesPlus veya Tespih & Tasbih)",
     "beta.info.item2": "Platformunuz (Android için Google Play e-postanız / iOS için Apple ID e-postanız)",
     "beta.info.item3": "Cihaz modeliniz (Örn: Samsung Galaxy S23, iPhone 14 Pro vb.)",
     "beta.info.item4": "Android için Google Play 14 günlük test kuralına katılım onayı",
@@ -165,31 +146,31 @@ const translations = {
     "beta.android_rule.desc": "Google Play politikaları gereğince, davet linkini kabul ettikten sonra test sürümünü indirip en az 14 gün boyunca cihazınızda yüklü tutmanız gerekmektedir.",
     "beta.active_apps.title": "Şu Anda Test Aşamasında Olan Projelerimiz",
     "beta.active_apps.desc": "Aşağıdaki projelerimizden dilediğinizi e-postanızda belirterek test grubuna dahil olabilirsiniz:",
-    "beta.app1.tag": "Oyunlar • Öncelikli Test",
-    "beta.app1.name": "Mina's Pixel Pets",
-    "beta.app1.desc": "Çok yakında çıkacak sanal evcil hayvan bakım oyunumuzun kapalı test süreci.",
     "beta.app2.tag": "Araçlar • Erken Erişim",
     "beta.app2.name": "Dialpad T9 Plus",
     "beta.app2.desc": "Google Play'de yayında! Yeni gelecek sürüm özelliklerinin erken erişim testi.",
     "beta.app3.tag": "Yaşam Tarzı • Erken Erişim",
     "beta.app3.name": "Tespih & Tasbih: Zikir & Dhikr",
     "beta.app3.desc": "iOS TestFlight ve yeni sürüm özelliklerinin kapalı testi.",
+    "beta.app4.tag": "Araçlar • Android",
+    "beta.app4.name": "SMSRulesPlus",
+    "beta.app4.desc": "Cihaz içi akıllı SMS/MMS düzenleyici erken erişim ve kapalı test süreci.",
     "beta.app.btn_apply": "Bu Projeyi Test Et →",
     "beta.kvkk_box.title": "KVKK & Veri Güvenliği Bilgilendirmesi",
-    "beta.kvkk_box.desc": "E-posta yoluyla ilettiğiniz bilgiler, yalnızca 6698 sayılı KVKK m. 5/2-c ve m. 5/2-f hükümleri kapsamında Google Play Console ve/veya Apple TestFlight sistemlerinde kapalı test davetiyesi oluşturmak ve test sürecini koordine etmek amacıyla işlenir. Bilgileriniz ticari veya pazarlama amaçlarıyla kullanılmaz ve üçüncü şahıslara kesinlikle aktarılmaz. Detaylı bilgi için",
+    "beta.kvkk_box.desc": "Kendi e-posta istemcinizle gönüllü olarak ilettiğiniz bilgiler, yalnızca 6698 sayılı KVKK m. 5/2-c ve m. 5/2-f kapsamında Google Play Console ve/veya Apple App Store Connect (TestFlight) sistemlerinde kapalı test davetiyesi oluşturmak amacıyla işlenir. Bilgileriniz ticari veya pazarlama amaçlarıyla kullanılmaz. Detaylı bilgi için",
     "beta.kvkk_box.link": "KVKK Aydınlatma Metnimizi",
     "beta.kvkk_box.suffix": "inceleyebilirsiniz.",
     "cookie.badge": "ÇEREZ BİLDİRİMİ",
     "cookie.title": "Çerez ve Gizlilik Tercihleri",
-    "cookie.desc": "Sitemizde tema ve dil tercihlerinizi hatırlamak için zorunlu yerel depolama ile yalnızca açık rızanız halinde anonim ziyaretçi istatistikleri (Google Tag Manager / Google Analytics) kullanılmaktadır. Reklam veya hedefleme çerezi kullanılmaz.",
+    "cookie.desc": "Sitemizde tema ve dil tercihlerinizi hatırlamak için zorunlu yerel depolama kullanılır. Analitik komut dosyaları (Google Tag Manager / Analytics) rızanız olmadan KESİNLİKLE yüklenmez; yalnızca 'Tümünü Kabul Et' seçerseniz anonim ziyaretçi ölçümü başlar.",
     "cookie.btn_accept": "Tümünü Kabul Et",
     "cookie.btn_essential": "Yalnızca Zorunlular",
     "cookie.link_policy": "KVKK & Çerez Politikası →",
     "footer.legal.kvkk": "KVKK Aydınlatma Metni",
     "footer.legal.imprint": "Yasal Künye & Uyar-Kaldır",
     "footer.legal.cookies": "Çerez Tercihleri",
-    "contact.kvkk_note": "Mesajınızı göndererek, kişisel verilerinizin KVKK Aydınlatma Metni kapsamında incelenmesi ve yanıtlanması amacıyla işlenmesini kabul etmiş olursunuz.",
-    "contact.form.consent": "KVKK Aydınlatma Metni'ni okudum. İletişim formunu göndermekle, formdaki bilgilerimin talebimi yanıtlamak amacıyla teknik form sağlayıcısı (FormSubmit.co) aracılığıyla yurtdışı sunucular üzerinden işlenmesine ve aktarılmasına açık rıza veriyorum.",
+    "contact.kvkk_note": "E-posta ile iletişime geçerek, ilettiğiniz bilgilerin KVKK Aydınlatma Metni kapsamında yalnızca talebinizi yanıtlamak amacıyla işleneceğini kabul etmiş olursunuz.",
+    "contact.form.consent": "KVKK Aydınlatma Metni'ni okudum. Bu form üçüncü taraf bir form sunucusuna veri göndermez; mesajım doğrudan kendi e-posta uygulamam üzerinden soltechinapps@gmail.com adresine hazırlanacaktır.",
     "beta.kvkk_note": "Başvurunuzu göndererek, sağladığınız testçi bilgilerinizin KVKK Aydınlatma Metni kapsamında kapalı test süreçleri için işlenmesini onaylamış olursunuz.",
     "beta.form.consent": "KVKK Aydınlatma Metni'ni okudum. Sağladığım testçi bilgilerimin Google Play Console ve/veya Apple TestFlight sistemlerine kaydedilerek kapalı test davetiyesi gönderilmesi amacıyla işlenmesini ve yurtdışı uygulama mağazası sunucularına aktarılmasını onaylıyorum.",
     "theme.light": "Açık",
@@ -246,20 +227,6 @@ const translations = {
     "app.tespih.beta_sub": "APPLE TESTFLIGHT",
     "app.tespih.beta_main": "Join iOS Beta →",
     "app.tespih.badge": "Android & iOS",
-    "app.games.cat": "Games • Coming Soon!",
-    "app.games.title": "Mina's Pixel Pets",
-    "app.games.desc": "Raise and care for your virtual pets, customize rooms, enjoy seasonal weather, and welcome friendly animal visitors. A gentle, offline and kid-friendly pet-care game!",
-    "app.games.f1": "Virtual Pet Care",
-    "app.games.f2": "Room Customization & Seasons",
-    "app.games.f3": "Offline & Kid-Friendly",
-    "app.games.f4": "Coming Soon!",
-    "app.games.special_sub": "SPECIAL PAGE",
-    "app.games.special_main": "Coming Soon Page →",
-    "app.games.preview_sub": "PREVIEW",
-    "app.games.preview_main": "Screenshots →",
-    "app.games.details_link": "Game Page",
-    "app.games.beta_link": "Closed Beta",
-    "app.games.badge": "Coming Soon!",
     "app.badge.get_it_on": "GET IT ON",
     "app.badge.app_store": "DOWNLOAD ON THE",
     "app.btn.playstore": "Google Play",
@@ -278,7 +245,7 @@ const translations = {
     "about.b2.title": "Lightweight & Fast",
     "about.b2.desc": "Carefully optimized code structure that runs smoothly without draining resources.",
     "about.b3.title": "Privacy First",
-    "about.b3.desc": "Your data stays on your device and is not collected on external servers.",
+    "about.b3.desc": "We run no developer account servers; core data stays on-device (any third-party ad/map APIs are transparently disclosed in each app's Privacy Policy).",
     "about.b4.title": "Continuous Evolution",
     "about.b4.desc": "Products shaped, refined, and regularly updated through community feedback.",
     "reviews.badge": "COMMUNITY FEEDBACK",
@@ -294,9 +261,6 @@ const translations = {
     "blog.b2.date": "November 2026 • Live! iOS & Apple",
     "blog.b2.title": "Tespih & Tasbih: Zikir & Dhikr is Now Live on the Apple App Store!",
     "blog.b2.desc": "Following its release on Google Play, Tespih & Tasbih: Zikir & Dhikr is now officially available for iPhone and iPad on the App Store! Download now to experience realistic tasbih physics, soothing sound effects, Qibla compass, and daily dhikr tracking.",
-    "blog.b3.date": "Coming Soon! • Game Studio",
-    "blog.b3.title": "Development Underway for Mina's Pixel Pets!",
-    "blog.b3.desc": "Our upcoming offline virtual pet-care game Mina's Pixel Pets is currently in active development, featuring cozy retro pixel art for Google Play and App Store!",
     "faq.badge": "FREQUENTLY ASKED QUESTIONS",
     "faq.title": "Common Questions",
     "faq.q1": "Where can I find the Privacy Policy for your applications?",
@@ -315,27 +279,26 @@ const translations = {
     "contact.location.val": "Alacaatli, Ankara, Türkiye",
     "contact.social.title": "Social Media & Stores",
     "contact.form.title": "Send Us a Message",
-    "contact.form.subtitle": "Messages are delivered directly to soltechinapps@gmail.com via our secure form relay.",
+    "contact.form.subtitle": "No third-party form relay is used — your message opens directly in your own email app addressed to soltechinapps@gmail.com.",
     "contact.form.name": "Your Name",
     "contact.form.name_ph": "e.g., Alex Johnson",
     "contact.form.email": "Email Address",
     "contact.form.email_ph": "name@example.com",
     "contact.form.topic": "Select App / Topic",
     "contact.form.opt.general": "General / Partnership",
-    "contact.form.opt.games": "Mina's Pixel Pets",
     "contact.form.msg": "Your Message",
     "contact.form.msg_ph": "Type your message here...",
-    "contact.form.submit": "Send Message",
-    "contact.form.success": "Thank you! Your message has been sent successfully.",
+    "contact.form.submit": "Open Email Draft",
+    "contact.form.success": "Your email draft is ready! If your email client did not open automatically, please email soltechinapps@gmail.com directly.",
     "footer.desc": "Independent technology studio crafting test-driven, user experience oriented mobile apps and games.",
     "footer.col.apps": "Our Apps",
     "footer.col.legal": "Privacy & Verification",
     "footer.privacy.dialpad": "Dialpad T9 Plus — Privacy Policy",
+    "footer.privacy.smsrulesplus": "SMSRulesPlus — Privacy Policy",
     "footer.privacy.tespih": "Tespih & Tasbih — Privacy Policy",
     "footer.col.links": "Quick Links",
     "footer.rights": "All rights reserved.",
-    "footer.app3": "Mina's Pixel Pets",
-    "footer.pages_info": "Hosted ready for GitHub Pages • TR / EN • Dark / Light",
+    "footer.pages_info": "GitHub Pages • TR / EN • Dark / Light",
     "beta.breadcrumb": "Closed Beta Application",
     "beta.badge": "GOOGLE PLAY CLOSED TESTING & APPLE TESTFLIGHT",
     "beta.title": "Join Closed Beta",
@@ -347,8 +310,7 @@ const translations = {
     "beta.btn.copy": "📋 Copy Email Address",
     "beta.copied": "Copied! ✅",
     "beta.info.title": "What to Include in Your Email:",
-    "beta.info.item1": "App you wish to test (Dialpad T9 Plus or Tespih & Tasbih)",
-    "beta.minaspets_note": "This game is currently in active development and is not yet in closed beta. Testing will be announced upon completion of the development phase.",
+    "beta.info.item1": "App you wish to test (Dialpad T9 Plus, SMSRulesPlus, or Tespih & Tasbih)",
     "beta.info.item2": "Target platform (Google Play email for Android / Apple ID email for iOS)",
     "beta.info.item3": "Device model (e.g., Samsung Galaxy S23, iPhone 14 Pro etc.)",
     "beta.info.item4": "Confirmation for Google Play 14-day continuous testing commitment (Android only)",
@@ -356,31 +318,31 @@ const translations = {
     "beta.android_rule.desc": "Under Google Play developer policies, testers must download the build and keep it installed on their device for at least 14 consecutive days.",
     "beta.active_apps.title": "Projects Currently in Closed Beta",
     "beta.active_apps.desc": "Mention any of the projects below in your application email to join the testing track:",
-    "beta.app1.tag": "Games • Priority Testing",
-    "beta.app1.name": "Mina's Pixel Pets",
-    "beta.app1.desc": "Closed beta testing track for our upcoming cozy virtual pet-care game.",
     "beta.app2.tag": "Utilities • Early Access",
     "beta.app2.name": "Dialpad T9 Plus",
     "beta.app2.desc": "Live on Google Play! Early access testing track for upcoming dialer features.",
     "beta.app3.tag": "Lifestyle • Early Access",
     "beta.app3.name": "Tespih & Tasbih: Zikir & Dhikr",
-    "beta.app3.desc": "Apple TestFlight testing for new features and cloud synchronization.",
+    "beta.app3.desc": "Apple TestFlight and early access testing for new features and refinements.",
+    "beta.app4.tag": "Utilities • Android",
+    "beta.app4.name": "SMSRulesPlus",
+    "beta.app4.desc": "Closed testing track for our 100% on-device smart SMS/MMS organizer.",
     "beta.app.btn_apply": "Test This App →",
     "beta.kvkk_box.title": "KVKK & Privacy Notice",
-    "beta.kvkk_box.desc": "Information provided via email is processed solely under Turkish Data Protection Law (KVKK art. 5/2-c and 5/2-f) to enroll your email into Google Play Console and/or Apple TestFlight to deliver beta invitations. Your data is never used for commercial or marketing purposes and is never shared with third parties. For details, please review our",
+    "beta.kvkk_box.desc": "Information voluntarily sent via your email client is processed solely under Turkish Data Protection Law (KVKK Art. 5/2-c and 5/2-f) and GDPR Art. 6/1-b to enroll your email into Google Play Console and/or Apple App Store Connect (TestFlight) to deliver beta invitations. Your data is never used for marketing or commercial sales. For details, please review our",
     "beta.kvkk_box.link": "KVKK Clarification Text",
     "beta.kvkk_box.suffix": ".",
     "cookie.badge": "COOKIE NOTICE",
     "cookie.title": "Cookie & Privacy Preferences",
-    "cookie.desc": "We use essential local storage to remember your theme and language preferences, and only with your explicit consent, anonymous visitor statistics via Google Tag Manager / Google Analytics. No advertising or retargeting cookies are used.",
+    "cookie.desc": "We use essential local storage to remember your theme and language preferences. Analytics scripts (Google Tag Manager / Analytics) are NEVER loaded without your explicit opt-in consent; anonymous visitor counting starts only if you click 'Accept All'.",
     "cookie.btn_accept": "Accept All",
     "cookie.btn_essential": "Essential Only",
     "cookie.link_policy": "KVKK & Cookie Policy →",
     "footer.legal.kvkk": "KVKK Clarification Text",
     "footer.legal.imprint": "Legal Imprint & Notice-Takedown",
     "footer.legal.cookies": "Cookie Preferences",
-    "contact.kvkk_note": "By sending your message, you acknowledge that your personal data will be processed in accordance with our KVKK Clarification Text to respond to your inquiry.",
-    "contact.form.consent": "I have read the KVKK Clarification Text. By submitting this contact form, I explicitly consent to the processing and cross-border transfer of my form details via our form relay provider (FormSubmit.co) solely to answer my inquiry.",
+    "contact.kvkk_note": "By contacting us via email, you acknowledge that your personal data will be processed in accordance with our KVKK Clarification Text solely to respond to your inquiry.",
+    "contact.form.consent": "I have read the KVKK Clarification Text. This form does not transmit data through any third-party form relay; it prepares an email directly in my own email app addressed to soltechinapps@gmail.com.",
     "beta.kvkk_note": "By submitting your tester application, you confirm that your provided information will be processed under our KVKK Clarification Text for closed testing purposes.",
     "beta.form.consent": "I have read the KVKK Clarification Text. I consent to the enrollment of my testing credentials into Google Play Console and/or Apple TestFlight to receive beta invitations and the requisite cross-border data transfer to app store servers.",
     "theme.light": "Light",
@@ -485,13 +447,37 @@ document.addEventListener("DOMContentLoaded", () => {
       divider.style.order = "2";
     });
 
+    // Update cookie banner policy link for active language
+    const cookiePolicyLinkEl = document.getElementById("cookiePolicyLink");
+    if (cookiePolicyLinkEl) {
+      cookiePolicyLinkEl.setAttribute("href", getCookiePolicyUrl(lang));
+    }
+
     // Update document title dynamically based on route and language
     const path = window.location.pathname.toLowerCase();
-    if (path.includes("terms")) {
+    if (path.includes("privacy-policies")) {
+      if (path.includes("dialt9plus")) {
+        document.title = lang === "tr"
+          ? "Dialpad T9 Plus — Gizlilik Politikası | soltechin"
+          : "Dialpad T9 Plus — Privacy Policy | soltechin";
+      } else if (path.includes("smsrulesplus")) {
+        document.title = lang === "tr"
+          ? "SMSRulesPlus — Gizlilik Politikası | soltechin"
+          : "SMSRulesPlus — Privacy Policy | soltechin";
+      } else {
+        document.title = lang === "tr"
+          ? "Tespih & Tasbih: Zikir & Dhikr — Gizlilik Politikası | soltechin"
+          : "Tespih & Tasbih: Zikir & Dhikr — Privacy Policy | soltechin";
+      }
+    } else if (path.includes("terms")) {
       if (path.includes("dialpad")) {
         document.title = lang === "tr"
           ? "Dialpad T9 Plus — Hizmet Şartları | soltechin"
           : "Dialpad T9 Plus — Terms of Service | soltechin";
+      } else if (path.includes("smsrulesplus")) {
+        document.title = lang === "tr"
+          ? "SMSRulesPlus — Hizmet Şartları | soltechin"
+          : "SMSRulesPlus — Terms of Service | soltechin";
       } else if (path.includes("tespih")) {
         document.title = lang === "tr"
           ? "Tespih & Tasbih: Zikir & Dhikr — Hizmet Şartları | soltechin"
@@ -517,14 +503,14 @@ document.addEventListener("DOMContentLoaded", () => {
       document.title = lang === "tr"
         ? "Dialpad T9 Plus — soltechin Araçlar"
         : "Dialpad T9 Plus — soltechin Utilities";
+    } else if (path.includes("smsrulesplus")) {
+      document.title = lang === "tr"
+        ? "SMSRulesPlus — soltechin Araçlar"
+        : "SMSRulesPlus — soltechin Utilities";
     } else if (path.includes("tespih-tasbih")) {
       document.title = lang === "tr"
         ? "Tespih & Tasbih: Zikir & Dhikr — soltechin Yaşam Tarzı"
         : "Tespih & Tasbih: Zikir & Dhikr — soltechin Lifestyle";
-    } else if (path.includes("minaspixelpets")) {
-      document.title = lang === "tr"
-        ? "Mina's Pixel Pets — Çok Yakında! | soltechin Oyunlar"
-        : "Mina's Pixel Pets — Coming Soon! | soltechin Games";
     } else {
       document.title = lang === "tr"
         ? "soltechin — Mobil Uygulamalar & Yeni Nesil Oyunlar"
@@ -588,91 +574,136 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // 6. Contact Form Real Email Handler (FormSubmit.co)
+  // 6. Contact Form Direct Email Composer (Zero third-party form relay — KVKK Art. 9 & GDPR compliant)
   const contactForm = document.getElementById("contactForm");
   const formFeedback = document.getElementById("formFeedback");
   if (contactForm && formFeedback) {
-    contactForm.addEventListener("submit", async (e) => {
+    contactForm.addEventListener("submit", (e) => {
       e.preventDefault();
       const lang = localStorage.getItem("soltechin_lang") || "tr";
-      const submitBtn = contactForm.querySelector("button[type='submit']");
-      const originalHTML = submitBtn ? submitBtn.innerHTML : "";
+      const nameVal = (contactForm.querySelector("[name='Ad_Soyad']")?.value || "").trim();
+      const emailVal = (contactForm.querySelector("[name='Eposta']")?.value || "").trim();
+      const topicEl = contactForm.querySelector("[name='Konu']");
+      const topicText = topicEl && topicEl.selectedIndex >= 0
+        ? topicEl.options[topicEl.selectedIndex].text
+        : "Genel";
+      const msgVal = (contactForm.querySelector("[name='Mesaj']")?.value || "").trim();
 
-      if (submitBtn) {
-        submitBtn.disabled = true;
-        submitBtn.textContent = lang === "tr" ? "⏳ Gönderiliyor..." : "⏳ Sending...";
-      }
+      const subject = `[soltechin] ${topicText}`;
+      const bodyLines = lang === "tr"
+        ? [
+            `Ad Soyad: ${nameVal}`,
+            `E-posta: ${emailVal}`,
+            `Konu: ${topicText}`,
+            "",
+            msgVal
+          ]
+        : [
+            `Name: ${nameVal}`,
+            `Email: ${emailVal}`,
+            `Topic: ${topicText}`,
+            "",
+            msgVal
+          ];
 
-      const inputs = contactForm.querySelectorAll("input, select, textarea");
-      const payload = {
-        _subject: "📬 [soltechin Web Sitesi] Yeni İletişim Mesajı",
-        _template: "table"
-      };
-      inputs.forEach((input) => {
-        if (input.name || input.placeholder) {
-          const key = input.getAttribute("name") || input.getAttribute("placeholder") || "field";
-          if (input.type === "checkbox") {
-            payload[key] = input.checked ? "Onaylandı (Açık Rıza)" : "Onaylanmadı";
-          } else {
-            payload[key] = input.value;
-          }
-        }
-      });
+      const mailtoUrl =
+        `mailto:soltechinapps@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(bodyLines.join("\n"))}`;
 
-      try {
-        await fetch("https://formsubmit.co/ajax/soltechinapps@gmail.com", {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-            "Accept": "application/json"
-          },
-          body: JSON.stringify(payload)
-        });
-      } catch (err) {
-        console.warn("Form gönderim logu:", err);
-      }
-
-      if (submitBtn) {
-        submitBtn.disabled = false;
-        submitBtn.innerHTML = originalHTML;
-      }
+      window.location.href = mailtoUrl;
 
       formFeedback.textContent = translations[lang]["contact.form.success"];
       formFeedback.style.display = "block";
-      contactForm.reset();
     });
   }
 
-  // 7. Cookie Banner & Privacy Preferences Management
+  // 7. Cookie Banner & Strict Opt-In GTM Loader (Zero pre-consent Google requests)
+  const GTM_ID = "GTM-N96SBWG2";
+
+  function clearAnalyticsCookies() {
+    const names = document.cookie.split(";").map((c) => c.split("=")[0].trim());
+    const hostParts = window.location.hostname.split(".");
+    const domains = [window.location.hostname];
+    if (hostParts.length >= 2) {
+      domains.push("." + hostParts.slice(-2).join("."));
+    }
+    names.forEach((name) => {
+      if (name === "_ga" || name.startsWith("_ga_") || name === "_gid" || name === "_gat") {
+        document.cookie = `${name}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/`;
+        domains.forEach((d) => {
+          document.cookie = `${name}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=${d}`;
+        });
+      }
+    });
+  }
+
+  function loadGtmScriptOnce() {
+    if (document.getElementById("soltechin-gtm-script")) return;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+    window.gtag("consent", "default", {
+      ad_storage: "denied",
+      ad_user_data: "denied",
+      ad_personalization: "denied",
+      analytics_storage: "granted"
+    });
+    window.dataLayer.push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+    const s = document.createElement("script");
+    s.id = "soltechin-gtm-script";
+    s.async = true;
+    s.src = `https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`;
+    document.head.appendChild(s);
+  }
+
   function updateAnalyticsConsent(granted) {
-    if (typeof window.gtag === "function") {
-      window.gtag("consent", "update", {
-        ad_storage: "denied",
-        ad_user_data: "denied",
-        ad_personalization: "denied",
-        analytics_storage: granted ? "granted" : "denied"
-      });
+    if (granted) {
+      loadGtmScriptOnce();
+      if (typeof window.gtag === "function") {
+        window.gtag("consent", "update", {
+          ad_storage: "denied",
+          ad_user_data: "denied",
+          ad_personalization: "denied",
+          analytics_storage: "granted"
+        });
+      }
+    } else {
+      if (typeof window.gtag === "function") {
+        window.gtag("consent", "update", {
+          ad_storage: "denied",
+          ad_user_data: "denied",
+          ad_personalization: "denied",
+          analytics_storage: "denied"
+        });
+      }
+      clearAnalyticsCookies();
     }
   }
 
-  function getCookiePolicyUrl() {
+  // Only load GTM automatically if user has ALREADY explicitly opted in
+  if (localStorage.getItem("soltechin_cookie_consent") === "all") {
+    loadGtmScriptOnce();
+  }
+
+  function getCookiePolicyUrl(langOverride) {
+    const activeLang = langOverride || localStorage.getItem("soltechin_lang") || "tr";
+    const anchor = activeLang === "en" ? "cookie-policy-en" : "cerez-politikasi";
     const p = window.location.pathname.toLowerCase();
-    if (
+    if (p.includes("/privacy-policies")) {
+      return `https://soltechin.github.io/kvkk/index.html#${anchor}`;
+    } else if (
       p.includes("/apps/") ||
       p.includes("/terms/dialpad") ||
       p.includes("/terms/tespih") ||
-      p.includes("/privacy-policies/dialt9plus")
+      p.includes("/terms/smsrulesplus")
     ) {
-      return "../../kvkk/index.html#cerez-politikasi";
+      return `../../kvkk/index.html#${anchor}`;
     } else if (
       p.includes("/terms/") ||
       p.includes("/kvkk/") ||
-      p.includes("/kunye/") ||
-      p.includes("/privacy-policies")
+      p.includes("/kunye/")
     ) {
-      return "../kvkk/index.html#cerez-politikasi";
+      return `../kvkk/index.html#${anchor}`;
     }
-    return "kvkk/index.html#cerez-politikasi";
+    return `kvkk/index.html#${anchor}`;
   }
 
   function initCookieBanner() {

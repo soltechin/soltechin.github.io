@@ -1,32 +1,11 @@
 <!DOCTYPE html>
 <html lang="tr" data-theme="dark">
 <head>
-  <!-- Google Consent Mode v2 + Google Tag Manager -->
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    (function() {
-      var analyticsGranted = false;
-      try {
-        analyticsGranted = localStorage.getItem('soltechin_cookie_consent') === 'all';
-      } catch (e) {}
-      gtag('consent', 'default', {
-        'ad_storage': 'denied',
-        'ad_user_data': 'denied',
-        'ad_personalization': 'denied',
-        'analytics_storage': analyticsGranted ? 'granted' : 'denied',
-        'wait_for_update': 500
-      });
-    })();
-    gtag('js', new Date());
-  </script>
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N96SBWG2"></script>
-  <meta charset="UTF-8" />
+<meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kapalı Test Programı &amp; Testçi Başvurusu — soltechin</title>
   <link rel="icon" type="image/png" href="assets/img/favicon.png" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/style.css?v=11" />
+<link rel="stylesheet" href="assets/css/style.css?v=14" />
 </head>
 <body>
   <div class="ambient-glow"></div>
@@ -174,7 +153,25 @@
           </button>
         </div>
 
-        <!-- APP 2: TESPIH -->
+        <!-- APP 2: SMSRULESPLUS -->
+        <div class="selectable-card" style="cursor: default;">
+          <div class="selectable-top">
+            <span class="app-category-tag" style="display: inline-flex; align-items: center; gap: 6px;">
+              <img src="assets/img/icon-smsrulesplus.png" alt="SMSRulesPlus" style="width: 18px; height: 18px; border-radius: 4px;" />
+              <span data-i18n="beta.app4.tag">Araçlar • Android</span>
+            </span>
+            <span style="font-size: 0.8rem; color: #00d2ff; font-weight: 700;">Android</span>
+          </div>
+          <strong style="margin-top: 6px; font-size: 1.05rem;" data-i18n="beta.app4.name">SMSRulesPlus</strong>
+          <span style="font-size: 0.84rem; color: var(--text-secondary); margin-bottom: 12px;" data-i18n="beta.app4.desc">
+            Cihaz içi akıllı SMS/MMS düzenleyici erken erişim ve kapalı test süreci.
+          </span>
+          <button type="button" class="btn btn-secondary btn-sm select-app-trigger" data-app-name="SMSRulesPlus" data-platform="Android" style="margin-top: auto; font-size: 0.82rem; padding: 8px 12px;">
+            <span data-i18n="beta.app.btn_apply">Bu Projeyi Test Et →</span>
+          </button>
+        </div>
+
+        <!-- APP 3: TESPIH -->
         <div class="selectable-card" style="cursor: default;">
           <div class="selectable-top">
             <span class="app-category-tag" style="display: inline-flex; align-items: center; gap: 6px;">
@@ -192,15 +189,6 @@
           </button>
         </div>
       </div>
-
-      <!-- MINA'S PIXEL PETS STATUS NOTE -->
-      <div style="margin-top: 20px; padding: 16px 20px; border-radius: var(--radius-sm); background: var(--bg-secondary); border: 1px dashed var(--border-color); display: flex; align-items: center; gap: 14px;">
-        <img src="assets/img/icon-minaspixelpets.png" alt="Mina's Pixel Pets" style="width: 38px; height: 38px; border-radius: 8px; flex-shrink: 0;" />
-        <div style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.5;">
-          <strong style="color: var(--text-primary);">Mina's Pixel Pets:</strong> 
-          <span data-i18n="beta.minaspets_note">Bu oyunumuz şu an aktif geliştirme aşamasında olup kapalı test sürecinde değildir. Test süreci başladığında sitemizden ve sosyal medya hesaplarımızdan duyurulacaktır.</span>
-        </div>
-      </div>
     </div>
 
     <!-- CARD 3: KVKK & GİZLİLİK GÜVENCESİ -->
@@ -213,7 +201,7 @@
           </h3>
           <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">
             <span data-i18n="beta.kvkk_box.desc">
-              E-posta yoluyla ilettiğiniz bilgiler, yalnızca 6698 sayılı KVKK m. 5/2-c ve m. 5/2-f hükümleri kapsamında Google Play Console ve/veya Apple TestFlight sistemlerinde kapalı test davetiyesi oluşturmak ve test sürecini koordine etmek amacıyla işlenir. Bilgileriniz ticari veya pazarlama amaçlarıyla kullanılmaz ve üçüncü şahıslara kesinlikle aktarılmaz. Detaylı bilgi için
+              Kendi e-posta istemcinizle gönüllü olarak ilettiğiniz bilgiler, yalnızca 6698 sayılı KVKK m. 5/2-c ve m. 5/2-f kapsamında Google Play Console ve/veya Apple App Store Connect (TestFlight) sistemlerinde kapalı test davetiyesi oluşturmak amacıyla işlenir. Bilgileriniz ticari veya pazarlama amaçlarıyla kullanılmaz. Detaylı bilgi için
             </span>
             <a href="kvkk/index.html" style="color: var(--brand-cyan); text-decoration: underline; font-weight: 600;" data-i18n="beta.kvkk_box.link">KVKK Aydınlatma Metnimizi</a>
             <span data-i18n="beta.kvkk_box.suffix">inceleyebilirsiniz.</span>
@@ -245,8 +233,8 @@
           <h4 data-i18n="footer.col.apps">Uygulamalarımız</h4>
           <ul>
             <li><a href="apps/dialpad-t9-plus/index.html">Dialpad T9 Plus</a></li>
+            <li><a href="apps/smsrulesplus/index.html">SMSRulesPlus</a></li>
             <li><a href="apps/tespih-tasbih/index.html">Tespih &amp; Tasbih: Zikir &amp; Dhikr</a></li>
-            <li><a href="apps/minaspixelpets/index.html" data-i18n="footer.app3">Mina's Pixel Pets</a></li>
           </ul>
         </div>
 
@@ -256,6 +244,7 @@
             <li><a href="kvkk/index.html" data-i18n="footer.legal.kvkk">KVKK Aydınlatma Metni</a></li>
             <li><a href="kunye/index.html" data-i18n="footer.legal.imprint">Yasal Künye &amp; Uyar-Kaldır</a></li>
             <li><a href="https://soltechin.github.io/privacy-policies/dialt9plus/" data-i18n="footer.privacy.dialpad">Dialpad T9 Plus — Gizlilik Politikası</a></li>
+            <li><a href="https://soltechin.github.io/privacy-policies/smsrulesplus/" data-i18n="footer.privacy.smsrulesplus">SMSRulesPlus — Gizlilik Politikası</a></li>
             <li><a href="https://soltechin.github.io/privacy-policies/" data-i18n="footer.privacy.tespih">Tespih &amp; Tasbih — Gizlilik Politikası</a></li>
             <li><a href="terms/index.html">Hizmet Şartları Dizini</a></li>
             <li><a href="#cookie-settings" data-open-cookie-settings data-i18n="footer.legal.cookies">Çerez Tercihleri</a></li>
@@ -275,13 +264,13 @@
       </div>
 
       <div class="footer-bottom">
-        <span>© 2026 <strong>soltechin</strong>. <span data-i18n="footer.rights">Tüm hakları saklıdır.</span></span>
-        <span data-i18n="footer.pages_info">GitHub Pages için hazır • TR / EN • Koyu / Açık</span>
+        <span>© 2026–2027 <strong>soltechin</strong>. <span data-i18n="footer.rights">Tüm hakları saklıdır.</span></span>
+        <span data-i18n="footer.pages_info">GitHub Pages • TR / EN • Koyu / Açık</span>
       </div>
     </div>
   </footer>
 
-  <script src="assets/js/main.js?v=12"></script>
+  <script src="assets/js/main.js?v=14"></script>
   <script>
     document.addEventListener("DOMContentLoaded", () => {
       const DEVELOPER_EMAIL = "soltechinapps@gmail.com";

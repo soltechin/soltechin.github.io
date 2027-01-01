@@ -1,36 +1,13 @@
 <!DOCTYPE html>
 <html lang="tr" data-theme="dark">
 <head>
-  <!-- Google Consent Mode v2 + Google Tag Manager -->
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    (function() {
-      var analyticsGranted = false;
-      try {
-        analyticsGranted = localStorage.getItem('soltechin_cookie_consent') === 'all';
-      } catch (e) {}
-      gtag('consent', 'default', {
-        'ad_storage': 'denied',
-        'ad_user_data': 'denied',
-        'ad_personalization': 'denied',
-        'analytics_storage': analyticsGranted ? 'granted' : 'denied',
-        'wait_for_update': 500
-      });
-    })();
-    gtag('js', new Date());
-  </script>
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N96SBWG2"></script>
-  <meta name="google-site-verification" content="Hm6sdgpVbzs0E8lmsZ9-DydbkFanm_SZz1u7_OBSzvU" />
+<meta name="google-site-verification" content="Hm6sdgpVbzs0E8lmsZ9-DydbkFanm_SZz1u7_OBSzvU" />
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>soltechin — Mobile Apps & Games</title>
-  <meta name="description" content="soltechin — Mobile Apps & Games Studio. Creators of Dialpad T9 Plus, Tespih & Tasbih: Zikir & Dhikr, and upcoming mobile games." />
+  <meta name="description" content="soltechin — Mobile Apps & Games Studio by Savaş OLTEKİN. Creators of Dialpad T9 Plus, Tespih & Tasbih: Zikir & Dhikr, and SMSRulesPlus." />
   <link rel="icon" type="image/png" href="assets/img/favicon.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/style.css?v=11" />
+<link rel="stylesheet" href="assets/css/style.css?v=14" />
 </head>
 <body>
   <div class="ambient-glow"></div>
@@ -94,7 +71,7 @@
 
         <div class="hero-stats">
           <div class="stat-item">
-            <h4 class="gradient-text">3</h4>
+            <h4 class="gradient-text">2</h4>
             <p data-i18n="hero.stat.1">Aktif Kategori</p>
           </div>
           <div class="stat-item">
@@ -140,7 +117,6 @@
         <button class="tab-btn active" data-filter="all" data-i18n="apps.tab.all">Tümü</button>
         <button class="tab-btn" data-filter="utilities" data-i18n="apps.tab.utilities">Araçlar</button>
         <button class="tab-btn" data-filter="lifestyle" data-i18n="apps.tab.lifestyle">Yaşam Tarzı</button>
-        <button class="tab-btn" data-filter="games" data-i18n="apps.tab.games">Oyunlar</button>
       </div>
 
       <!-- Apps Grid -->
@@ -214,17 +190,21 @@
               <a href="apps/smsrulesplus/index.html" class="app-icon-box" title="SMSRulesPlus">
                 <img src="assets/img/icon-smsrulesplus.png" alt="SMSRulesPlus Logo" width="64" height="64" />
               </a>
-              <span class="app-category-tag">Araçlar • Android</span>
+              <span class="app-category-tag">
+                <span data-lang-block="tr">Araçlar • Kişisel Proje</span>
+                <span data-lang-block="en" style="display: none;">Utilities • Personal Project</span>
+              </span>
             </div>
             <h3 class="app-title"><a href="apps/smsrulesplus/index.html" style="color: inherit; text-decoration: none;">SMSRulesPlus</a></h3>
             <p class="app-desc">
-              SMS/MMS mesajlarını %100 cihaz içinde akıllı kurallarla otomatik sınıflandıran, gizlilik odaklı Varsayılan SMS/MMS uygulaması.
+              <span data-lang-block="tr">SMS/MMS mesajlarını cihaz içinde akıllı kurallarla sınıflandıran, mağaza dışı kişisel Varsayılan SMS/MMS uygulaması.</span>
+              <span data-lang-block="en" style="display: none;">Personal, non-store Default SMS/MMS Handler for Android organizing messages on-device with smart rules and optional user-configured AI/backup tools.</span>
             </p>
             <div class="app-features-list">
-              <span class="feature-chip">Akıllı Klasörler</span>
-              <span class="feature-chip">Özel Kurallar</span>
-              <span class="feature-chip">%100 Yerel İşleme</span>
-              <span class="feature-chip">Android'e Özel</span>
+              <span class="feature-chip"><span data-lang-block="tr">Akıllı Klasörler</span><span data-lang-block="en" style="display: none;">Smart Folders</span></span>
+              <span class="feature-chip"><span data-lang-block="tr">Özel Kurallar</span><span data-lang-block="en" style="display: none;">Custom Rules</span></span>
+              <span class="feature-chip"><span data-lang-block="tr">Şifreli Kasa</span><span data-lang-block="en" style="display: none;">Encrypted Vault</span></span>
+              <span class="feature-chip"><span data-lang-block="tr">Kişisel Proje</span><span data-lang-block="en" style="display: none;">Personal Project</span></span>
             </div>
           </div>
 
@@ -238,18 +218,21 @@
                   <line x1="16" y1="17" x2="8" y2="17"></line>
                 </svg>
                 <div class="store-badge-text">
-                  <span class="store-badge-sub">ÖZEL SAYFA</span>
-                  <span class="store-badge-main">Uygulama Tanıtımı →</span>
+                  <span class="store-badge-sub" data-i18n="app.dialpad.details_sub">ÖZEL SAYFA</span>
+                  <span class="store-badge-main" data-i18n="app.dialpad.details_main">Uygulama Tanıtımı →</span>
                 </div>
               </a>
             </div>
             <div class="app-card-footer">
               <div class="app-meta-links">
                 <a href="https://soltechin.github.io/privacy-policies/smsrulesplus/">
-                  <span>Gizlilik Politikası</span>
+                  <span data-i18n="app.link.privacy">Gizlilik Politikası</span>
+                </a>
+                <a href="terms/smsrulesplus/index.html">
+                  <span data-i18n="app.link.terms">Hizmet Şartları</span>
                 </a>
               </div>
-              <span class="bundle-badge badge-cyan">Sadece Android</span>
+              <span class="bundle-badge badge-cyan" data-i18n="app.dialpad.badge">Sadece Android</span>
             </div>
           </div>
         </article>
@@ -309,61 +292,6 @@
                 </a>
               </div>
               <span class="bundle-badge badge-green" data-i18n="app.tespih.badge">Android &amp; iOS</span>
-            </div>
-          </div>
-        </article>
-
-        <!-- 3. Games: Mina's Pixel Pets (Coming Soon Page) -->
-        <article class="app-card" data-category="games">
-          <div>
-            <div class="app-card-top">
-              <a href="apps/minaspixelpets/index.html" class="app-icon-box" title="Mina's Pixel Pets">
-                <img src="assets/img/icon-minaspixelpets.png" alt="Mina's Pixel Pets Logo" width="64" height="64" />
-              </a>
-              <span class="app-category-tag coming-soon" data-i18n="app.games.cat">Oyunlar • Çok Yakında!</span>
-            </div>
-            <h3 class="app-title"><a href="apps/minaspixelpets/index.html" style="color: inherit; text-decoration: none;" data-i18n="app.games.title">Mina's Pixel Pets</a></h3>
-            <p class="app-desc" data-i18n="app.games.desc">
-              Sevimli sanal evcil hayvanınızı büyütün, odalarını dekore edin ve mevsimsel etkinliklerin tadını çıkarın. Çocuk dostu ve çevrimdışı oynanabilen sıcak bir evcil hayvan bakım oyunu!
-            </p>
-            <div class="app-features-list">
-              <span class="feature-chip" data-i18n="app.games.f1">Sanal Evcil Hayvan Bakımı</span>
-              <span class="feature-chip" data-i18n="app.games.f2">Oda Dekorasyonu &amp; Mevsimler</span>
-              <span class="feature-chip" data-i18n="app.games.f3">Çevrimdışı Oynanabilir</span>
-              <span class="feature-chip" data-i18n="app.games.f4">Çok Yakında!</span>
-            </div>
-          </div>
-
-          <div>
-            <div class="store-buttons">
-              <a href="apps/minaspixelpets/index.html" class="store-badge badge-accent-purple">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ec4899" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
-                </svg>
-                <div class="store-badge-text">
-                  <span class="store-badge-sub" data-i18n="app.games.special_sub">ÖZEL SAYFA</span>
-                  <span class="store-badge-main" data-i18n="app.games.special_main">Tanıtım Sayfası →</span>
-                </div>
-              </a>
-              <a href="apps/minaspixelpets/index.html#preview" class="store-badge">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a855f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
-                  <circle cx="8.5" cy="8.5" r="1.5"></circle>
-                  <polyline points="21 15 16 10 5 21"></polyline>
-                </svg>
-                <div class="store-badge-text">
-                  <span class="store-badge-sub" data-i18n="app.games.preview_sub">GÖRSELLER</span>
-                  <span class="store-badge-main" data-i18n="app.games.preview_main">Ekran Görüntüleri →</span>
-                </div>
-              </a>
-            </div>
-            <div class="app-card-footer">
-              <div class="app-meta-links">
-                <a href="apps/minaspixelpets/index.html">
-                  <span>↗</span> <span data-i18n="app.games.details_link">Oyun Sayfası</span>
-                </a>
-              </div>
-              <span class="bundle-badge badge-amber" data-i18n="app.games.badge">Çok Yakında!</span>
             </div>
           </div>
         </article>
@@ -429,7 +357,7 @@
           <div class="bento-card bento-card-3">
             <div class="bento-icon-glow">🔒</div>
             <h4 data-i18n="about.b3.title">Gizlilik Önceliği</h4>
-            <p data-i18n="about.b3.desc">Verileriniz harici sunuculara aktarılmaz, cihaz içinde korunur.</p>
+            <p data-i18n="about.b3.desc">Geliştirici sunucularında kullanıcı hesabı tutulmaz; temel veriler cihaz içinde işlenir (üçüncü taraf reklam/harita servisleri Gizlilik Politikalarında şeffafça açıklanır).</p>
           </div>
 
           <div class="bento-card bento-card-4">
@@ -493,14 +421,6 @@
           <h3 data-i18n="blog.b2.title">Tespih &amp; Tasbih: Zikir &amp; Dhikr Artık Apple App Store'da Yayında!</h3>
           <p data-i18n="blog.b2.desc">
             Google Play'in ardından Tespih &amp; Tasbih: Zikir &amp; Dhikr uygulamamız şimdi iPhone ve iPad kullanıcıları için resmi olarak App Store'da yayınlandı! Gerçekçi boncuk fiziği, sesler, kıble pusulası ve zikir sayacı ile hemen App Store'dan indirebilirsiniz.
-          </p>
-        </article>
-
-        <article class="blog-card">
-          <span class="blog-date" data-i18n="blog.b3.date">Çok Yakında! • Oyun Stüdyosu</span>
-          <h3 data-i18n="blog.b3.title">Mina's Pixel Pets İçin Geliştirme Süreci Devam Ediyor!</h3>
-          <p data-i18n="blog.b3.desc">
-            Games kategorimizdeki sevimli sanal evcil hayvan bakım oyunumuz Mina's Pixel Pets geliştirme aşamasında; huzurlu retro piksel sanatı ve çevrimdışı oynanışıyla çok yakında Google Play ve App Store'da!
           </p>
         </article>
       </div>
@@ -663,8 +583,8 @@
               <label data-i18n="contact.form.topic">İlgili Uygulama / Konu</label>
               <select class="form-control" name="Konu">
                 <option value="dialpad">Dialpad T9 Plus</option>
+                <option value="smsrulesplus">SMSRulesPlus</option>
                 <option value="tespih">Tespih &amp; Tasbih: Zikir &amp; Dhikr</option>
-                <option value="minaspixelpets" data-i18n="contact.form.opt.games">Mina's Pixel Pets</option>
                 <option value="general" data-i18n="contact.form.opt.general">Genel / İş Birliği</option>
               </select>
             </div>
@@ -673,13 +593,13 @@
               <textarea class="form-control" name="Mesaj" required placeholder="Mesajınızı buraya yazın..." data-i18n-placeholder="contact.form.msg_ph"></textarea>
             </div>
             <div class="consent-box">
-              <input type="checkbox" id="kvkkConsentCheck" name="Form_Yurtdisi_Aktarim_Onayi" required />
+              <input type="checkbox" id="kvkkConsentCheck" name="KVKK_Aydinlatma_Okundu" required />
               <label for="kvkkConsentCheck">
                 <span data-lang-block="tr">
-                  <a href="kvkk/index.html" target="_blank">KVKK Aydınlatma Metni</a>'ni okudum. İletişim formunu göndermekle, formdaki bilgilerimin talebimi yanıtlamak amacıyla teknik form sağlayıcısı (FormSubmit.co) aracılığıyla yurtdışı sunucular üzerinden işlenmesine ve aktarılmasına açık rıza veriyorum.
+                  <a href="kvkk/index.html" target="_blank">KVKK Aydınlatma Metni</a>'ni okudum. Bu form üçüncü taraf bir form sunucusuna veri göndermez; mesajım doğrudan kendi e-posta uygulamam üzerinden <strong>soltechinapps@gmail.com</strong> adresine hazırlanacaktır.
                 </span>
                 <span data-lang-block="en" style="display: none;">
-                  I have read the <a href="kvkk/index.html" target="_blank">KVKK Clarification Text</a>. By submitting this contact form, I explicitly consent to the processing and cross-border transfer of my form details via our form relay provider (FormSubmit.co) solely to answer my inquiry.
+                  I have read the <a href="kvkk/index.html" target="_blank">KVKK Clarification Text</a>. This form does not send data through any third-party form relay; it opens a draft directly in my own email app addressed to <strong>soltechinapps@gmail.com</strong>.
                 </span>
               </label>
             </div>
@@ -688,7 +608,7 @@
                 <path d="m22 2-7 20-4-9-9-4Z"></path>
                 <path d="M22 2 11 13"></path>
               </svg>
-              <span data-i18n="contact.form.submit">Mesajı Gönder</span>
+              <span data-i18n="contact.form.submit">E-posta Taslağını Aç</span>
             </button>
             <p class="contact-alt-notice">
               <span data-lang-block="tr">
@@ -726,8 +646,8 @@
           <h4 data-i18n="footer.col.apps">Uygulamalarımız</h4>
           <ul>
             <li><a href="apps/dialpad-t9-plus/index.html">Dialpad T9 Plus</a></li>
+            <li><a href="apps/smsrulesplus/index.html">SMSRulesPlus</a></li>
             <li><a href="apps/tespih-tasbih/index.html">Tespih &amp; Tasbih: Zikir &amp; Dhikr</a></li>
-            <li><a href="apps/minaspixelpets/index.html" data-i18n="footer.app3">Mina's Pixel Pets</a></li>
           </ul>
         </div>
 
@@ -737,10 +657,9 @@
             <li><a href="kvkk/index.html" style="color: var(--brand-cyan); font-weight: 600;" data-i18n="footer.legal.kvkk">KVKK Aydınlatma Metni</a></li>
             <li><a href="kunye/index.html" data-i18n="footer.legal.imprint">Yasal Künye &amp; Uyar-Kaldır</a></li>
             <li><a href="https://soltechin.github.io/privacy-policies/dialt9plus/" data-i18n="footer.privacy.dialpad">Dialpad T9 Plus — Gizlilik Politikası</a></li>
+            <li><a href="https://soltechin.github.io/privacy-policies/smsrulesplus/" data-i18n="footer.privacy.smsrulesplus">SMSRulesPlus — Gizlilik Politikası</a></li>
             <li><a href="https://soltechin.github.io/privacy-policies/" data-i18n="footer.privacy.tespih">Tespih &amp; Tasbih — Gizlilik Politikası</a></li>
-            <li><a href="terms/dialpad-t9-plus/index.html">Dialpad T9 Plus — Hizmet Şartları</a></li>
-            <li><a href="terms/tespih-tasbih/index.html">Tespih &amp; Tasbih — Hizmet Şartları</a></li>
-            <li><a href="terms/index.html">Hizmet Şartları Dizini</a></li>
+            <li><a href="terms/index.html"><span data-lang-block="tr">Hizmet Şartları Dizini</span><span data-lang-block="en" style="display: none;">Terms of Service Index</span></a></li>
             <li><a href="#cookie-settings" data-open-cookie-settings data-i18n="footer.legal.cookies">Çerez Tercihleri</a></li>
             <li><a href="app-ads.txt">app-ads.txt</a></li>
           </ul>
@@ -758,12 +677,12 @@
       </div>
 
       <div class="footer-bottom">
-        <span>© 2026 <strong>soltechin</strong>. <span data-i18n="footer.rights">Tüm hakları saklıdır.</span></span>
-        <span data-i18n="footer.pages_info">GitHub Pages için hazır • TR / EN • Koyu / Açık</span>
+        <span>© 2026–2027 <strong>soltechin</strong>. <span data-i18n="footer.rights">Tüm hakları saklıdır.</span></span>
+        <span data-i18n="footer.pages_info">GitHub Pages • TR / EN • Koyu / Açık</span>
       </div>
     </div>
   </footer>
 
-  <script src="assets/js/main.js?v=12"></script>
+  <script src="assets/js/main.js?v=14"></script>
 </body>
 </html>
